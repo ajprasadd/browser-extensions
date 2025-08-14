@@ -1,0 +1,58 @@
+Identify and Remove Suspicious Browser Extensions in a structured way:
+
+Step-by-Step Guide
+1. Open the Browser’s Extension/Add-on Manager
+Chrome:
+Click the three dots (⋮) → Extensions → Manage Extensions
+Or type chrome://extensions/ in the address bar.
+Firefox:
+Click the hamburger menu (☰) → Add-ons and themes → Extensions
+Or type about:addons in the address bar.
+2. Review Installed Extensions Carefully
+
+Look for extensions you don’t remember installing.
+Extensions with generic names or no clear publisher can be risky.
+Watch out for ones related to “free VPN,” “search enhancers,” “shopping deals,” or “video downloaders”—these are common malware disguises.
+
+3. Check Permissions & Reviews
+Click Details or More info for each extension.
+Check if permissions seem excessive:
+Examples of red flags:
+“Read and change all your data on all websites”
+“Access your clipboard”
+“Record your screen”
+Search the extension name on Google + “malware” or “scam.”
+Look at user reviews in the extension store for reports of suspicious behavior.
+
+4. Identify Unused or Suspicious Extensions
+Mark any you don’t use regularly.
+Flag extensions with poor ratings, shady permissions, or unknown publishers.
+
+5. Remove Suspicious or Unnecessary Extensions
+Click Remove (Chrome) or Disable/Remove (Firefox).
+If unsure, disable first instead of removing—test if the browser works fine without it.
+
+6. Restart Browser & Check Performance
+Close all browser windows, reopen, and see if:
+Pages load faster
+CPU/RAM usage drops
+Pop-ups/ads disappear
+
+7. Research How Malicious Extensions Harm Users
+Malicious browser extensions can:
+Steal passwords or session cookies.
+Redirect searches to ad/malware sites.
+Inject malicious ads into pages.
+Monitor keystrokes.
+Hijack social media accounts.
+
+8. Document Steps Taken
+
+Example Log Table:
+
+Step	Action Taken	                    Extension Name	              Status	 Notes
+1	Opened Chrome Extension Manager          	—	                         —	       —
+2	Reviewed installed extensions	        "Free Shopping Deals"         Removable	 Suspicious permissions
+3	Checked reviews & publisher	            "Dark Mode Plus"	          Kept	     Trusted source
+4	Removed unused	                        "Video Downloader HD"	      Removable	 Not in use
+5	Restarted browser	                         —	                         —	     Browser loads faster
